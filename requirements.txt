@@ -1,0 +1,6 @@
+boto3
+langchain-aws
+langchain
+langchain-community
+langchain-text-splitters
+faiss-cpu
